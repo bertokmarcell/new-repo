@@ -1,0 +1,55 @@
+main{
+    margin: auto;
+    width: 50%;
+    background-color: rgb(241, 200, 149);
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "n"
+    "h"
+    "ar"
+    "f"
+    ;
+}
+/* aside{grid-area: as;} */
+article{grid-area: ar;
+background-color: rgb(241, 200, 149);
+}
+nav{grid-area: n;
+background-image: url(kepek/bg-nav.png);}
+header{grid-area: h;
+}
+footer{grid-area: f;}
+body{
+    
+    background-image: url(kepek/Graphic\ design\ templates\ for\ small\ business\ -\ Halftone\ Texture\ Gradient\ Background\ Gr.jpg);
+    
+}
+li{
+    margin-right: 40px;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+p{
+    font-size: 13px;
+}
+.zeneh1{
+    border: solid rgba(105, 105, 105, 0.637) 3px;
+    font-size: 25px;
+}
+.h1container{
+    text-align: left;
+    font-size: 20px;
+}
+.dives{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+
+}
+.img-fluid{
+    margin: 5px;
+}
+.card-header{
+    color: antiquewhite;
+}
